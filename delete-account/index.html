@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://www.gstatic.com/firebasejs/ https://apis.google.com; connect-src https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://australia-southeast1-cardnest-54707.cloudfunctions.net; frame-src https://cardnest-54707.firebaseapp.com; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<!-- tools/site/publish.sh puts the browser key here (ADR 0052). -->
+<meta name="firebase-key" content="AIzaSyCqQcA4TIWch0vOKyNvd5_dQE_TO27bQYk">
+<title>Delete your account · Cardnest</title>
+<meta name="description" content="Delete your Cardnest account and the synced copy of your cards.">
+<meta name="theme-color" content="#F7F8FA" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E1013" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://cardnest.outbox.au/delete-account/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/tokens.css">
+<link rel="stylesheet" href="/assets/site.css">
+<script type="module" src="/assets/delete-account.js"></script>
+</head>
+<body>
+<header class="wrap">
+<a class="brand" href="/" aria-label="Cardnest home">
+  <svg class="mark" width="40" height="40" viewBox="0 0 60 60" fill="none" aria-hidden="true">
+    <rect x="10" y="10" width="34" height="22" rx="5" transform="rotate(-14 27 21)" fill="#F4B860"/>
+    <rect x="13" y="16" width="34" height="22" rx="5" transform="rotate(-4 30 27)" fill="#B5F0DF"/>
+    <rect x="14" y="22" width="34" height="22" rx="5" fill="#7CE0C3"/>
+    <path d="M8 44c6 8 38 8 44 0" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>
+  </svg>
+  <span class="wordmark">card<span>nest</span></span>
+</a>
+</header>
+
+<main class="wrap page">
+  <h1>Delete your Cardnest account</h1>
+  <p class="lede">This deletes your account and the synced copy of your cards. Your own cards stay on your phones.</p>
+
+  <h2>What gets deleted</h2>
+  <ul>
+    <li>The synced copy of your cards, photos and settings</li>
+    <li>Your recovery key and recovery passphrase</li>
+    <li>Your Cardnest sign-in</li>
+  </ul>
+
+  <h2>What stays</h2>
+  <ul>
+    <li>Your own cards on your phones</li>
+    <li>Backups you saved</li>
+  </ul>
+  <h2>If you’re in a family</h2>
+  <ul>
+    <li>If you run it, it closes. Everyone keeps a copy of every shared card, and sharing stops. We delete the family’s encrypted cards 30 days later.</li>
+    <li>If you’re a member, you leave it. The cards you shared stay with the family.</li>
+  </ul>
+  <p>Deleting your account doesn’t cancel a subscription. Cancel it in <a href="https://play.google.com/store/account/subscriptions?package=au.cardnest.app">Google Play</a> if you don’t want it to renew.</p>
+
+  <section id="account" class="panel" hidden>
+    <div id="signed-out">
+      <h2>Sign in to continue</h2>
+      <p>Use the Google account you use in Cardnest.</p>
+      <button type="button" id="sign-in" class="button">Sign in with Google</button>
+    </div>
+    <div id="signed-in" hidden>
+      <h2 id="signed-in-as" tabindex="-1"></h2>
+      <div class="actions">
+        <button type="button" id="delete" class="button danger">Delete account</button>
+        <button type="button" id="other" class="button quiet">Use another account</button>
+      </div>
+    </div>
+    <p id="message" class="message" role="status"></p>
+  </section>
+  <noscript><p>This page needs JavaScript to sign you in. You can email us instead.</p></noscript>
+
+  <h2>Can’t sign in?</h2>
+  <p>Email <a href="mailto:CardnestPrivacy@outbox.au">CardnestPrivacy@outbox.au</a> from the address on your account, and we’ll delete it for you.</p>
+</main>
+
+<dialog id="confirm" aria-labelledby="confirm-title" aria-describedby="confirm-text">
+  <h1 id="confirm-title">Delete your account?</h1>
+  <p id="confirm-text">This can’t be undone. Your cards stay on your phones.</p>
+  <form method="dialog" class="actions">
+    <button value="delete" class="button danger">Delete account</button>
+    <button value="" class="button quiet" autofocus>Cancel</button>
+  </form>
+</dialog>
+
+<footer class="wrap">
+  <p>A wallet for loyalty, membership and gift cards. Made in Australia.</p>
+  <nav aria-label="Cardnest pages">
+    <a href="/privacy/">Privacy policy</a>
+    <a href="/terms/">Terms of use</a>
+    <a href="/security/">Security</a>
+    <a href="/delete-account/">Delete your account</a>
+  </nav>
+</footer>
+</body>
+</html>

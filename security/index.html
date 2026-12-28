@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light dark">
+<title>How Cardnest protects your cards · Cardnest</title>
+<meta name="description" content="How Cardnest encrypts your cards, what our server can and can’t see, and the limits.">
+<meta name="theme-color" content="#F7F8FA" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E1013" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://cardnest.outbox.au/security/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/tokens.css">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<header class="wrap">
+<a class="brand" href="/" aria-label="Cardnest home">
+  <svg class="mark" width="40" height="40" viewBox="0 0 60 60" fill="none" aria-hidden="true">
+    <rect x="10" y="10" width="34" height="22" rx="5" transform="rotate(-14 27 21)" fill="#F4B860"/>
+    <rect x="13" y="16" width="34" height="22" rx="5" transform="rotate(-4 30 27)" fill="#B5F0DF"/>
+    <rect x="14" y="22" width="34" height="22" rx="5" fill="#7CE0C3"/>
+    <path d="M8 44c6 8 38 8 44 0" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>
+  </svg>
+  <span class="wordmark">card<span>nest</span></span>
+</a>
+</header>
+
+<main class="wrap page">
+  <h1>How Cardnest protects your cards</h1>
+  <p class="updated">Last updated: 31 December 2026</p>
+  <p>This page explains how Cardnest protects your cards, what we can and can’t see, and what no app can protect you from.</p>
+  <h2>On your phone</h2>
+  <ul>
+  <li>Your cards, photos and history are in an encrypted database (SQLCipher, AES-256). Its key is made on your phone and protected by Android’s secure key storage.</li>
+  <li>Android’s own cloud backup is turned off for Cardnest, so an unencrypted copy can’t slip out that way.</li>
+  <li>You can lock the app with your fingerprint, face or a PIN of 4 to 8 digits. While the lock is on, screenshots are blocked and the recent apps screen is blank.</li>
+  <li>Notifications never contain a card number, PIN or security code. Family notifications stay hidden while your phone is locked. Reminders can name a card, unless you turn on Hide card names or set Android to hide private notifications on the lock screen.</li>
+  </ul>
+  <h2>When you sync (Plus and Family)</h2>
+  <p>Your phone encrypts each card, photo and entry before it is sent, using XChaCha20-Poly1305 from the open source libsodium library. Every record is tied to its place and version, so a changed or swapped record is refused.</p>
+  <p>The keys are made on your phone. Our server holds only locked copies of them, which open with your recovery key, your recovery passphrase or a device you’ve already signed in. A passphrase goes through Argon2id, which makes guessing slow.</p>
+  <p><strong>We can’t reset any of these.</strong> If you lose all of them, the synced copy can’t be recovered.</p>
+  <h3>Adding a device</h3>
+  <p>The new device shows a code that works once, for 10 minutes. Your signed-in phone scans it and sends the key locked to that one device.</p>
+  <h3>Family sharing</h3>
+  <p>Each family has its own key. It is locked separately for each person, using keys the phones exchanged through the invite, so our server can’t add someone in secret. When someone leaves or is removed, the family gets a new key before anyone else can join.</p>
+  <p>A PIN, security code or photo of the back of a card is shared only if you choose it for that card.</p>
+  <h2>What our server can see</h2>
+  <div class="table" tabindex="0" role="region" aria-label="What our server can and can’t see">
+  <table>
+  <thead>
+  <tr>
+  <th scope="col">It can see</th>
+  <th scope="col">It can’t see</th>
+  </tr>
+  </thead>
+  <tbody><tr>
+  <td>Your email address and account ID</td>
+  <td>Card names, stores and card types</td>
+  </tr>
+  <tr>
+  <td>How many cards, entries and photos you sync, and their size</td>
+  <td>Card numbers, barcodes, PINs and security codes</td>
+  </tr>
+  <tr>
+  <td>When something changed</td>
+  <td>Balances, spending, points and notes</td>
+  </tr>
+  <tr>
+  <td>How many devices you use</td>
+  <td>Your photos</td>
+  </tr>
+  <tr>
+  <td>Your plan</td>
+  <td>Your recovery key and passphrase</td>
+  </tr>
+  <tr>
+  <td>Who is in a family or other group, their roles, and when invites are used</td>
+  <td>Names and activity in the family</td>
+  </tr>
+  <tr>
+  <td>When you send a card by link, and whether it was picked up</td>
+  <td>Which card it was, or the link</td>
+  </tr>
+  </tbody></table>
+  </div>
+  <p>The server is in Sydney and runs on Google Firebase. It checks that requests for your cards come from the real Cardnest app, and each account can reach only its own data and that of the groups it is in. Each group has its own key.</p>
+  <h2>Backups</h2>
+  <p>A backup with a password is encrypted the same way as synced cards, with a key made from your password. Scheduled backups always need a password.</p>
+  <p>A backup without a password is not encrypted. Cardnest warns you before making one.</p>
+  <h2>New stores and designs</h2>
+  <p>New stores come from cardnest.outbox.au. The app accepts them only if they carry our signature, so nobody else can slip a file in.</p>
+  <h2>What Cardnest can’t protect you from</h2>
+  <ul>
+  <li>Someone using your phone while it and Cardnest are unlocked.</li>
+  <li>Someone who knows your PIN, or has your recovery key and your Google account.</li>
+  <li>A phone that has been hacked, or a keyboard or screen reader app that spies on you.</li>
+  <li>Someone else opening a card link before the person you meant it for. Whoever opens it first gets the card.</li>
+  <li>A family member copying a card you shared with them.</li>
+  <li>Someone photographing a barcode. Anyone with a gift card’s number and PIN can often spend it.</li>
+  </ul>
+  <h2>How it has been checked</h2>
+  <p>Every change goes through automatic tests, including tests that search the server’s stored data for card details. The app has not been checked by an outside security company. If that changes, we’ll say so here.</p>
+  <h2>Report a problem</h2>
+  <p>If you find a security problem, email <a href="mailto:CardnestSupport@outbox.au">CardnestSupport@outbox.au</a> with “Security” in the subject. Please give us a chance to fix it before you tell others. We’ll reply within 5 business days, and we won’t take action against anyone who looks for problems in good faith and leaves other people’s data alone.</p>
+</main>
+
+<footer class="wrap">
+  <p>A wallet for loyalty, membership and gift cards. Made in Australia.</p>
+  <nav aria-label="Cardnest pages">
+    <a href="/privacy/">Privacy policy</a>
+    <a href="/terms/">Terms of use</a>
+    <a href="/security/">Security</a>
+    <a href="/delete-account/">Delete your account</a>
+  </nav>
+</footer>
+</body>
+</html>

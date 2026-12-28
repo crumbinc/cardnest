@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>A card for you · Cardnest</title>
+<meta name="description" content="Open the link to add a card to Cardnest.">
+<meta name="theme-color" content="#F7F8FA" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E1013" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://cardnest.outbox.au/card/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/tokens.css">
+<link rel="stylesheet" href="/assets/site.css">
+<script type="module" src="/assets/card.js"></script>
+</head>
+<body>
+<header class="wrap">
+<a class="brand" href="/" aria-label="Cardnest home">
+  <svg class="mark" width="40" height="40" viewBox="0 0 60 60" fill="none" aria-hidden="true">
+    <rect x="10" y="10" width="34" height="22" rx="5" transform="rotate(-14 27 21)" fill="#F4B860"/>
+    <rect x="13" y="16" width="34" height="22" rx="5" transform="rotate(-4 30 27)" fill="#B5F0DF"/>
+    <rect x="14" y="22" width="34" height="22" rx="5" fill="#7CE0C3"/>
+    <path d="M8 44c6 8 38 8 44 0" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>
+  </svg>
+  <span class="wordmark">card<span>nest</span></span>
+</a>
+</header>
+
+<main class="wrap page">
+  <h1>Someone sent you a card</h1>
+  <p class="lede">Open it in Cardnest to add it to your wallet.</p>
+
+  <section id="card" class="panel" hidden>
+    <h2>Have Cardnest on this phone?</h2>
+    <p>Open the card in the app, then choose Add to wallet. It needs Plus or Family, but no account.</p>
+    <a id="open" class="button">Open Cardnest</a>
+  </section>
+  <p id="missing" class="message" role="status" hidden>This link isn’t complete. Ask the person who sent it to send it again.</p>
+
+  <h2>Don’t have it yet?</h2>
+  <ol>
+    <li>Get Cardnest from <a href="https://play.google.com/store/apps/details?id=au.cardnest.app">Google Play</a>. It’s for Android phones and tablets.</li>
+    <li>Come back to the message and open the link again.</li>
+  </ol>
+
+  <h2>Your card stays private</h2>
+  <p>The code in your link never leaves this browser, so this website can’t see it. The card is locked on its way to you, and Cardnest can’t read it. The link works once, for up to 7 days.</p>
+  <noscript><p>This page needs JavaScript to open the app. You can scan the code on the other person’s phone with your camera instead.</p></noscript>
+</main>
+
+<footer class="wrap">
+  <p>A wallet for loyalty, membership and gift cards. Made in Australia.</p>
+  <nav aria-label="Cardnest pages">
+    <a href="/privacy/">Privacy policy</a>
+    <a href="/terms/">Terms of use</a>
+    <a href="/security/">Security</a>
+    <a href="/delete-account/">Delete your account</a>
+  </nav>
+</footer>
+</body>
+</html>
