@@ -1,0 +1,2954 @@
+{
+  "version": 1,
+  "revision": 6,
+  "brands": [
+    {
+      "id": "everyday-rewards",
+      "name": "Everyday Rewards",
+      "type": "loyalty",
+      "category": "supermarket",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#F37021",
+        "to": "#FBB57A"
+      },
+      "template": {
+        "layout": "band"
+      },
+      "website": "https://www.everydayrewards.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "everyday-rewards-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/everydayrewards.com.au"
+      },
+      "popular": 1
+    },
+    {
+      "id": "flybuys",
+      "name": "Flybuys",
+      "type": "loyalty",
+      "category": "supermarket",
+      "format": "code128",
+      "numberPattern": "^6008\\d{12}$",
+      "colours": {
+        "from": "#003DA5",
+        "to": "#00214F"
+      },
+      "template": {
+        "layout": "band"
+      },
+      "website": "https://www.flybuys.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "programme": "flybuys",
+      "artwork": {
+        "logo": "flybuys-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/flybuys.com.au"
+      },
+      "popular": 2
+    },
+    {
+      "id": "qantas-frequent-flyer",
+      "name": "Qantas Frequent Flyer",
+      "type": "loyalty",
+      "category": "travel",
+      "format": "code128",
+      "numberPattern": "^\\d{7,10}$",
+      "colours": {
+        "from": "#E40000",
+        "to": "#8F0000"
+      },
+      "template": {
+        "layout": "stripe",
+        "accent": "#FFFFFF"
+      },
+      "website": "https://www.qantas.com",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "qantas-frequent-flyer-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/qantas.com"
+      },
+      "popular": 3
+    },
+    {
+      "id": "velocity",
+      "name": "Velocity Frequent Flyer",
+      "type": "loyalty",
+      "category": "travel",
+      "format": "code128",
+      "numberPattern": "^\\d{10}$",
+      "colours": {
+        "from": "#C8102E",
+        "to": "#6E0A19"
+      },
+      "template": {
+        "layout": "stripe",
+        "accent": "#1A1A1A"
+      },
+      "website": "https://www.velocityfrequentflyer.com",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "velocity-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/velocityfrequentflyer.com"
+      },
+      "popular": 4
+    },
+    {
+      "id": "onepass",
+      "name": "OnePass",
+      "type": "loyalty",
+      "category": "department",
+      "format": "code128",
+      "numberPattern": "^\\d{10,16}$",
+      "colours": {
+        "from": "#F26522",
+        "to": "#9C3A0E"
+      },
+      "website": "https://www.onepass.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "onepass-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/onepass.com.au"
+      },
+      "popular": 5
+    },
+    {
+      "id": "myer-one",
+      "name": "MYER one",
+      "type": "loyalty",
+      "category": "department",
+      "format": "code128",
+      "numberPattern": "^\\d{12,16}$",
+      "colours": {
+        "from": "#1A1A1A",
+        "to": "#3A3A3A"
+      },
+      "template": {
+        "layout": "band",
+        "nameWeight": "light"
+      },
+      "website": "https://www.myer.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "myer-one-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/myer.com.au"
+      },
+      "popular": 6
+    },
+    {
+      "id": "priceline-sister-club",
+      "name": "Priceline Sister Club",
+      "type": "loyalty",
+      "category": "pharmacy",
+      "format": "code128",
+      "numberPattern": "^\\d{10,16}$",
+      "colours": {
+        "from": "#E6007E",
+        "to": "#8A004B"
+      },
+      "template": {
+        "layout": "band"
+      },
+      "website": "https://www.priceline.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "priceline-sister-club-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/priceline.com.au"
+      },
+      "popular": 7
+    },
+    {
+      "id": "my-dans",
+      "name": "My Dan's",
+      "type": "loyalty",
+      "category": "liquor",
+      "format": "code128",
+      "numberPattern": "^\\d{9,16}$",
+      "colours": {
+        "from": "#1B5E20",
+        "to": "#0B2E10"
+      },
+      "template": {
+        "layout": "band"
+      },
+      "website": "https://www.danmurphys.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "my-dans-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/danmurphys.com.au"
+      },
+      "popular": 8
+    },
+    {
+      "id": "ebgames-edge",
+      "name": "EB Games Edge",
+      "type": "loyalty",
+      "category": "entertainment",
+      "format": "code128",
+      "numberPattern": "^\\d{10,16}$",
+      "colours": {
+        "from": "#FF6600",
+        "to": "#A33F00"
+      },
+      "template": {
+        "layout": "stripe",
+        "accent": "#1A1A1A"
+      },
+      "website": "https://www.ebgames.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "ebgames-edge-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/ebgames.com.au"
+      },
+      "popular": 9
+    },
+    {
+      "id": "bunnings-powerpass",
+      "name": "Bunnings PowerPass",
+      "type": "loyalty",
+      "category": "home",
+      "format": "code128",
+      "numberPattern": "^\\d{9,16}$",
+      "colours": {
+        "from": "#0D5C36",
+        "to": "#06301C"
+      },
+      "template": {
+        "layout": "stripe",
+        "accent": "#DA291C"
+      },
+      "website": "https://www.bunnings.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "bunnings-powerpass-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/bunnings.com.au"
+      },
+      "popular": 10
+    },
+    {
+      "id": "mecca-beauty-loop",
+      "name": "MECCA Beauty Loop",
+      "type": "loyalty",
+      "category": "beauty",
+      "format": "code128",
+      "numberPattern": "^\\d{9,16}$",
+      "colours": {
+        "from": "#111111",
+        "to": "#3A3A3A"
+      },
+      "template": {
+        "layout": "band",
+        "nameWeight": "light"
+      },
+      "website": "https://www.mecca.com",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "mecca-beauty-loop-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/mecca.com"
+      },
+      "popular": null
+    },
+    {
+      "id": "rebel-rewards",
+      "name": "Rebel Rewards",
+      "type": "loyalty",
+      "category": "sport",
+      "format": "code128",
+      "numberPattern": "^\\d{10,16}$",
+      "colours": {
+        "from": "#E4002B",
+        "to": "#800018"
+      },
+      "template": {
+        "layout": "stripe",
+        "accent": "#1A1A1A"
+      },
+      "website": "https://www.rebelsport.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "rebel-rewards-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/rebelsport.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "supercheap-auto-club",
+      "name": "Supercheap Auto Club Plus",
+      "type": "loyalty",
+      "category": "motoring",
+      "format": "code128",
+      "numberPattern": "^\\d{10,16}$",
+      "colours": {
+        "from": "#E31837",
+        "to": "#7A0F1F"
+      },
+      "template": {
+        "layout": "stripe",
+        "accent": "#1A1A1A"
+      },
+      "website": "https://www.supercheapauto.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "supercheap-auto-club-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/supercheapauto.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "7-eleven",
+      "name": "7-Eleven",
+      "type": "loyalty",
+      "category": "general",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#FFFFFF",
+        "to": "#EE2737"
+      },
+      "template": {
+        "layout": "stripe",
+        "accent": "#F58220",
+        "stripes": [
+          "#00843D",
+          "#F58220",
+          "#EE2737"
+        ]
+      },
+      "website": "https://www.7eleven.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "7-eleven-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/7eleven.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "bcf-club",
+      "name": "BCF Club",
+      "type": "loyalty",
+      "category": "outdoors",
+      "format": "code128",
+      "numberPattern": "^\\d{10,16}$",
+      "colours": {
+        "from": "#00533E",
+        "to": "#002A20"
+      },
+      "template": {
+        "layout": "band"
+      },
+      "website": "https://www.bcf.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "bcf-club-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/bcf.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "spotlight-vip",
+      "name": "Spotlight VIP",
+      "type": "loyalty",
+      "category": "home",
+      "format": "code128",
+      "numberPattern": "^\\d{9,16}$",
+      "colours": {
+        "from": "#D71920",
+        "to": "#6F0C10"
+      },
+      "template": {
+        "layout": "band"
+      },
+      "website": "https://www.spotlightstores.com",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "spotlight-vip-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/spotlightstores.com"
+      },
+      "popular": null
+    },
+    {
+      "id": "sephora-beauty-pass",
+      "name": "Sephora Beauty Pass",
+      "type": "loyalty",
+      "category": "beauty",
+      "format": "code128",
+      "numberPattern": "^\\d{9,16}$",
+      "colours": {
+        "from": "#1A1A1A",
+        "to": "#3A3A3A"
+      },
+      "template": {
+        "layout": "band",
+        "nameWeight": "light"
+      },
+      "website": "https://www.sephora.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "sephora-beauty-pass-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/sephora.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "boost-vibe",
+      "name": "Boost Vibe",
+      "type": "loyalty",
+      "category": "dining",
+      "format": "qr",
+      "numberPattern": null,
+      "colours": {
+        "from": "#E5007D",
+        "to": "#7A0043"
+      },
+      "template": {
+        "layout": "band"
+      },
+      "website": "https://www.boostjuice.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "boost-vibe-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/boostjuice.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "cotton-on-rewards",
+      "name": "Cotton On Rewards",
+      "type": "loyalty",
+      "category": "fashion",
+      "format": "code128",
+      "numberPattern": "^\\d{9,16}$",
+      "colours": {
+        "from": "#1A1A1A",
+        "to": "#000000"
+      },
+      "template": {
+        "layout": "stripe",
+        "accent": "#FFFFFF"
+      },
+      "website": "https://cottonon.com",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "cotton-on-rewards-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/cottonon.com"
+      },
+      "popular": null
+    },
+    {
+      "id": "nrma",
+      "name": "NRMA",
+      "type": "membership",
+      "category": "motoring",
+      "format": "code128",
+      "numberPattern": "^\\d{10,16}$",
+      "colours": {
+        "from": "#0067B1",
+        "to": "#00355C"
+      },
+      "template": {
+        "layout": "band"
+      },
+      "website": "https://www.mynrma.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "nrma-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/mynrma.com.au"
+      },
+      "popular": 1
+    },
+    {
+      "id": "racv",
+      "name": "RACV",
+      "type": "membership",
+      "category": "motoring",
+      "format": "code128",
+      "numberPattern": "^\\d{10,16}$",
+      "colours": {
+        "from": "#003A70",
+        "to": "#001E3A"
+      },
+      "template": {
+        "layout": "band"
+      },
+      "website": "https://www.racv.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "racv-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/racv.com.au"
+      },
+      "popular": 2
+    },
+    {
+      "id": "racq",
+      "name": "RACQ",
+      "type": "membership",
+      "category": "motoring",
+      "format": "code128",
+      "numberPattern": "^\\d{10,16}$",
+      "colours": {
+        "from": "#00539B",
+        "to": "#002B50"
+      },
+      "template": {
+        "layout": "band"
+      },
+      "website": "https://www.racq.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "racq-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/racq.com.au"
+      },
+      "popular": 3
+    },
+    {
+      "id": "raa",
+      "name": "RAA",
+      "type": "membership",
+      "category": "motoring",
+      "format": "code128",
+      "numberPattern": "^\\d{10,16}$",
+      "colours": {
+        "from": "#E4002B",
+        "to": "#7A0017"
+      },
+      "template": {
+        "layout": "band"
+      },
+      "website": "https://www.raa.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "raa-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/raa.com.au"
+      },
+      "popular": 4
+    },
+    {
+      "id": "rac-wa",
+      "name": "RAC WA",
+      "type": "membership",
+      "category": "motoring",
+      "format": "code128",
+      "numberPattern": "^\\d{10,16}$",
+      "colours": {
+        "from": "#F58220",
+        "to": "#9A4E0A"
+      },
+      "template": {
+        "layout": "band"
+      },
+      "website": "https://rac.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "rac-wa-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/rac.com.au"
+      },
+      "popular": 5
+    },
+    {
+      "id": "costco",
+      "name": "Costco",
+      "type": "membership",
+      "category": "warehouse",
+      "format": "code128",
+      "numberPattern": "^\\d{10,16}$",
+      "colours": {
+        "from": "#E31837",
+        "to": "#005DAA"
+      },
+      "template": {
+        "layout": "split"
+      },
+      "website": "https://www.costco.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "costco-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/costco.com.au"
+      },
+      "popular": 6
+    },
+    {
+      "id": "anytime-fitness",
+      "name": "Anytime Fitness",
+      "type": "membership",
+      "category": "fitness",
+      "format": "qr",
+      "numberPattern": null,
+      "colours": {
+        "from": "#5B2D90",
+        "to": "#2E1749"
+      },
+      "website": "https://www.anytimefitness.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "anytime-fitness-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/anytimefitness.com.au"
+      },
+      "popular": 7
+    },
+    {
+      "id": "goodlife-health-clubs",
+      "name": "Goodlife Health Clubs",
+      "type": "membership",
+      "category": "fitness",
+      "format": "code128",
+      "numberPattern": "^\\d{6,16}$",
+      "colours": {
+        "from": "#00A3E0",
+        "to": "#005B7F"
+      },
+      "website": "https://www.goodlifehealthclubs.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "goodlife-health-clubs-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/goodlifehealthclubs.com.au"
+      },
+      "popular": 8
+    },
+    {
+      "id": "fitness-first",
+      "name": "Fitness First",
+      "type": "membership",
+      "category": "fitness",
+      "format": "code128",
+      "numberPattern": "^\\d{6,16}$",
+      "colours": {
+        "from": "#E4002B",
+        "to": "#7A0017"
+      },
+      "template": {
+        "layout": "stripe",
+        "accent": "#1A1A1A"
+      },
+      "website": "https://www.fitnessfirst.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "fitness-first-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/fitnessfirst.com.au"
+      },
+      "popular": 9
+    },
+    {
+      "id": "woolworths-gift",
+      "name": "Woolworths",
+      "type": "gift",
+      "category": "supermarket",
+      "format": "code128",
+      "numberPattern": "^\\d{16,19}$",
+      "colours": {
+        "from": "#00A651",
+        "to": "#005A2B"
+      },
+      "template": {
+        "layout": "band"
+      },
+      "website": "https://www.woolworths.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "woolworths-gift-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/woolworths.com.au"
+      },
+      "popular": 1
+    },
+    {
+      "id": "coles-gift",
+      "name": "Coles",
+      "type": "gift",
+      "category": "supermarket",
+      "format": "code128",
+      "numberPattern": "^\\d{16,19}$",
+      "colours": {
+        "from": "#E01A22",
+        "to": "#7A0D12"
+      },
+      "template": {
+        "layout": "band"
+      },
+      "website": "https://www.coles.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "programme": "flybuys",
+      "artwork": {
+        "logo": "coles-gift-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/coles.com.au"
+      },
+      "popular": 2
+    },
+    {
+      "id": "myer-gift",
+      "name": "MYER",
+      "type": "gift",
+      "category": "department",
+      "format": "code128",
+      "numberPattern": "^\\d{16,19}$",
+      "colours": {
+        "from": "#1A1A1A",
+        "to": "#3A3A3A"
+      },
+      "template": {
+        "layout": "band",
+        "nameWeight": "light"
+      },
+      "website": "https://www.myer.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "myer-gift-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/myer.com.au"
+      },
+      "popular": 3
+    },
+    {
+      "id": "kmart-gift",
+      "name": "Kmart",
+      "type": "gift",
+      "category": "department",
+      "format": "code128",
+      "numberPattern": "^\\d{16,19}$",
+      "colours": {
+        "from": "#E4002B",
+        "to": "#7A0017"
+      },
+      "template": {
+        "layout": "band"
+      },
+      "website": "https://www.kmart.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "programme": "flybuys",
+      "artwork": {
+        "logo": "kmart-gift-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/kmart.com.au"
+      },
+      "popular": 4
+    },
+    {
+      "id": "target-gift",
+      "name": "Target",
+      "type": "gift",
+      "category": "department",
+      "format": "code128",
+      "numberPattern": "^\\d{16,19}$",
+      "colours": {
+        "from": "#CC0000",
+        "to": "#660000"
+      },
+      "template": {
+        "layout": "band"
+      },
+      "website": "https://www.target.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "target-gift-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/target.com.au"
+      },
+      "popular": 5
+    },
+    {
+      "id": "big-w-gift",
+      "name": "BIG W",
+      "type": "gift",
+      "category": "department",
+      "format": "code128",
+      "numberPattern": "^\\d{16,19}$",
+      "colours": {
+        "from": "#0067B1",
+        "to": "#00355C"
+      },
+      "template": {
+        "layout": "band"
+      },
+      "website": "https://www.bigw.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "big-w-gift-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/bigw.com.au"
+      },
+      "popular": 6
+    },
+    {
+      "id": "jb-hi-fi-gift",
+      "name": "JB Hi-Fi",
+      "type": "gift",
+      "category": "electronics",
+      "format": "code128",
+      "numberPattern": "^\\d{16,19}$",
+      "colours": {
+        "from": "#FFD100",
+        "to": "#B38F00"
+      },
+      "template": {
+        "layout": "stripe",
+        "accent": "#000000"
+      },
+      "website": "https://www.jbhifi.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "jb-hi-fi-gift-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/jbhifi.com.au"
+      },
+      "popular": 7
+    },
+    {
+      "id": "bunnings-gift",
+      "name": "Bunnings",
+      "type": "gift",
+      "category": "home",
+      "format": "code128",
+      "numberPattern": "^\\d{16,19}$",
+      "colours": {
+        "from": "#0D5C36",
+        "to": "#06301C"
+      },
+      "template": {
+        "layout": "stripe",
+        "accent": "#DA291C"
+      },
+      "website": "https://www.bunnings.com.au",
+      "checkBalanceUrl": "https://www.bunnings.com.au/gift-cards/check-balance",
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "bunnings-gift-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/bunnings.com.au"
+      },
+      "popular": 8
+    },
+    {
+      "id": "officeworks-gift",
+      "name": "Officeworks",
+      "type": "gift",
+      "category": "office",
+      "format": "code128",
+      "numberPattern": "^\\d{16,19}$",
+      "colours": {
+        "from": "#0072CE",
+        "to": "#003B6B"
+      },
+      "template": {
+        "layout": "band"
+      },
+      "website": "https://www.officeworks.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "officeworks-gift-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/officeworks.com.au"
+      },
+      "popular": 9
+    },
+    {
+      "id": "harvey-norman-gift",
+      "name": "Harvey Norman",
+      "type": "gift",
+      "category": "electronics",
+      "format": "code128",
+      "numberPattern": "^\\d{16,19}$",
+      "colours": {
+        "from": "#00467F",
+        "to": "#00243F"
+      },
+      "template": {
+        "layout": "band"
+      },
+      "website": "https://www.harveynorman.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "harvey-norman-gift-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/harveynorman.com.au"
+      },
+      "popular": 10
+    },
+    {
+      "id": "amazon-au-gift",
+      "name": "Amazon.com.au",
+      "type": "gift",
+      "category": "online",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#232F3E",
+        "to": "#0F1620"
+      },
+      "template": {
+        "layout": "stripe",
+        "accent": "#FF9900"
+      },
+      "website": "https://www.amazon.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "amazon-au-gift-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/amazon.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "google-play-gift",
+      "name": "Google Play",
+      "type": "gift",
+      "category": "online",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#01875F",
+        "to": "#014A34"
+      },
+      "website": "https://play.google.com",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "google-play-gift-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/play.google.com"
+      },
+      "popular": null
+    },
+    {
+      "id": "apple-gift",
+      "name": "Apple",
+      "type": "gift",
+      "category": "online",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#3A3A3C",
+        "to": "#1C1C1E"
+      },
+      "template": {
+        "layout": "gradient",
+        "nameWeight": "light"
+      },
+      "website": "https://www.apple.com/au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "apple-gift-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/apple.com"
+      },
+      "popular": null
+    },
+    {
+      "id": "uber-gift",
+      "name": "Uber",
+      "type": "gift",
+      "category": "online",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#1A1A1A",
+        "to": "#000000"
+      },
+      "template": {
+        "layout": "stripe",
+        "accent": "#FFFFFF"
+      },
+      "website": "https://www.uber.com/au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "uber-gift-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/uber.com"
+      },
+      "popular": null
+    },
+    {
+      "id": "ebgames-gift",
+      "name": "EB Games",
+      "type": "gift",
+      "category": "entertainment",
+      "format": "code128",
+      "numberPattern": "^\\d{16,19}$",
+      "colours": {
+        "from": "#FF6600",
+        "to": "#A33F00"
+      },
+      "template": {
+        "layout": "stripe",
+        "accent": "#1A1A1A"
+      },
+      "website": "https://www.ebgames.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "ebgames-gift-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/ebgames.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "event-cinemas-gift",
+      "name": "Event Cinemas",
+      "type": "gift",
+      "category": "entertainment",
+      "format": "code128",
+      "numberPattern": "^\\d{12,19}$",
+      "colours": {
+        "from": "#2B2B86",
+        "to": "#202068"
+      },
+      "website": "https://www.eventcinemas.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "event-cinemas-gift-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/eventcinemas.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "hoyts-gift",
+      "name": "HOYTS",
+      "type": "gift",
+      "category": "entertainment",
+      "format": "code128",
+      "numberPattern": "^\\d{12,19}$",
+      "colours": {
+        "from": "#E4002B",
+        "to": "#7A0017"
+      },
+      "template": {
+        "layout": "band"
+      },
+      "website": "https://www.hoyts.com.au",
+      "checkBalanceUrl": "https://www.hoyts.com.au/gift-card",
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "hoyts-gift-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/hoyts.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "village-cinemas-gift",
+      "name": "Village Cinemas",
+      "type": "gift",
+      "category": "entertainment",
+      "format": "code128",
+      "numberPattern": "^\\d{12,19}$",
+      "colours": {
+        "from": "#B8860B",
+        "to": "#5C4305"
+      },
+      "website": "https://villagecinemas.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "village-cinemas-gift-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/villagecinemas.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "dan-murphys-gift",
+      "name": "Dan Murphy's",
+      "type": "gift",
+      "category": "liquor",
+      "format": "code128",
+      "numberPattern": "^\\d{16,19}$",
+      "colours": {
+        "from": "#1B5E20",
+        "to": "#0B2E10"
+      },
+      "template": {
+        "layout": "band"
+      },
+      "website": "https://www.danmurphys.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "dan-murphys-gift-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/danmurphys.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "bws-gift",
+      "name": "BWS",
+      "type": "gift",
+      "category": "liquor",
+      "format": "code128",
+      "numberPattern": "^\\d{16,19}$",
+      "colours": {
+        "from": "#E4002B",
+        "to": "#7A0017"
+      },
+      "template": {
+        "layout": "stripe",
+        "accent": "#1A1A1A"
+      },
+      "website": "https://bws.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "bws-gift-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/bws.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "priceline-gift",
+      "name": "Priceline",
+      "type": "gift",
+      "category": "pharmacy",
+      "format": "code128",
+      "numberPattern": "^\\d{16,19}$",
+      "colours": {
+        "from": "#E6007E",
+        "to": "#8A004B"
+      },
+      "template": {
+        "layout": "band"
+      },
+      "website": "https://www.priceline.com.au",
+      "checkBalanceUrl": "https://www.pricelinegiftcard.com.au/checkbalance",
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "priceline-gift-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/priceline.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "chemist-warehouse-gift",
+      "name": "Chemist Warehouse",
+      "type": "gift",
+      "category": "pharmacy",
+      "format": "code128",
+      "numberPattern": "^\\d{16,19}$",
+      "colours": {
+        "from": "#005AAB",
+        "to": "#E31837"
+      },
+      "template": {
+        "layout": "split"
+      },
+      "website": "https://www.chemistwarehouse.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "chemist-warehouse-gift-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/chemistwarehouse.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "rebel-gift",
+      "name": "Rebel",
+      "type": "gift",
+      "category": "sport",
+      "format": "code128",
+      "numberPattern": "^\\d{16,19}$",
+      "colours": {
+        "from": "#E4002B",
+        "to": "#800018"
+      },
+      "template": {
+        "layout": "stripe",
+        "accent": "#1A1A1A"
+      },
+      "website": "https://www.rebelsport.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "rebel-gift-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/rebelsport.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "cotton-on-gift",
+      "name": "Cotton On",
+      "type": "gift",
+      "category": "fashion",
+      "format": "code128",
+      "numberPattern": "^\\d{16,19}$",
+      "colours": {
+        "from": "#1A1A1A",
+        "to": "#000000"
+      },
+      "template": {
+        "layout": "stripe",
+        "accent": "#FFFFFF"
+      },
+      "website": "https://cottonon.com",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "cotton-on-gift-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/cottonon.com"
+      },
+      "popular": null
+    },
+    {
+      "id": "the-iconic-gift",
+      "name": "THE ICONIC",
+      "type": "gift",
+      "category": "fashion",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#1A1A1A",
+        "to": "#3A3A3A"
+      },
+      "template": {
+        "layout": "band",
+        "nameWeight": "light"
+      },
+      "website": "https://www.theiconic.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "the-iconic-gift-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/theiconic.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "mecca-gift",
+      "name": "MECCA",
+      "type": "gift",
+      "category": "beauty",
+      "format": "code128",
+      "numberPattern": "^\\d{16,19}$",
+      "colours": {
+        "from": "#111111",
+        "to": "#3A3A3A"
+      },
+      "template": {
+        "layout": "band",
+        "nameWeight": "light"
+      },
+      "website": "https://www.mecca.com",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "mecca-gift-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/mecca.com"
+      },
+      "popular": null
+    },
+    {
+      "id": "sephora-gift",
+      "name": "Sephora",
+      "type": "gift",
+      "category": "beauty",
+      "format": "code128",
+      "numberPattern": "^\\d{16,19}$",
+      "colours": {
+        "from": "#1A1A1A",
+        "to": "#3A3A3A"
+      },
+      "template": {
+        "layout": "band",
+        "nameWeight": "light"
+      },
+      "website": "https://www.sephora.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "sephora-gift-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/sephora.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "ultimate-gift",
+      "name": "Ultimate",
+      "type": "gift",
+      "category": "general",
+      "format": "code128",
+      "numberPattern": "^\\d{16,19}$",
+      "colours": {
+        "from": "#7A1F5C",
+        "to": "#3D0F2E"
+      },
+      "website": "https://www.ultimategiftcards.com.au",
+      "checkBalanceUrl": "https://www.ultimategiftcards.com.au/check-balance/",
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "ultimate-gift-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/ultimategiftcards.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "webjet-gift",
+      "name": "Webjet",
+      "type": "gift",
+      "category": "travel",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#E4002B",
+        "to": "#7A0017"
+      },
+      "template": {
+        "layout": "band"
+      },
+      "website": "https://www.webjet.com.au",
+      "checkBalanceUrl": "https://services.webjet.com.au/web/payments/egiftcard/",
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "webjet-gift-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/webjet.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "medicare",
+      "name": "Medicare",
+      "type": "membership",
+      "category": "health",
+      "format": "none",
+      "numberPattern": "^[2-6]\\d{9,10}$",
+      "grouping": [
+        4,
+        5,
+        1
+      ],
+      "colours": {
+        "from": "#00794A",
+        "to": "#004D2F"
+      },
+      "template": {
+        "layout": "gradient"
+      },
+      "website": "https://www.servicesaustralia.gov.au/medicare",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "popular": null,
+      "artwork": {
+        "logo": "medicare-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "owner"
+      }
+    },
+    {
+      "id": "medibank",
+      "name": "Medibank",
+      "type": "membership",
+      "category": "health",
+      "format": "none",
+      "numberPattern": "^\\d{6,12}$",
+      "colours": {
+        "from": "#C4122F",
+        "to": "#6E0A1C"
+      },
+      "template": {
+        "layout": "gradient"
+      },
+      "website": "https://www.medibank.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "popular": null,
+      "artwork": {
+        "logo": "medibank-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "owner"
+      }
+    },
+    {
+      "id": "bupa",
+      "name": "Bupa",
+      "type": "membership",
+      "category": "health",
+      "format": "none",
+      "numberPattern": "^\\d{6,12}$",
+      "colours": {
+        "from": "#0079C8",
+        "to": "#003E70"
+      },
+      "template": {
+        "layout": "gradient"
+      },
+      "website": "https://www.bupa.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "popular": null,
+      "artwork": {
+        "logo": "bupa-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "owner"
+      }
+    },
+    {
+      "id": "hcf",
+      "name": "HCF",
+      "type": "membership",
+      "category": "health",
+      "format": "none",
+      "numberPattern": "^\\d{6,12}$",
+      "colours": {
+        "from": "#C93A1B",
+        "to": "#7A1E0C"
+      },
+      "template": {
+        "layout": "gradient"
+      },
+      "website": "https://www.hcf.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "popular": null,
+      "artwork": {
+        "logo": "hcf-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "owner"
+      }
+    },
+    {
+      "id": "nib",
+      "name": "nib",
+      "type": "membership",
+      "category": "health",
+      "format": "none",
+      "numberPattern": "^\\d{6,12}$",
+      "colours": {
+        "from": "#00803F",
+        "to": "#004D29"
+      },
+      "template": {
+        "layout": "gradient"
+      },
+      "website": "https://www.nib.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "popular": null,
+      "artwork": {
+        "logo": "nib-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "owner"
+      }
+    },
+    {
+      "id": "priority-pass",
+      "name": "Priority Pass",
+      "type": "membership",
+      "category": "travel",
+      "format": "qr",
+      "numberPattern": null,
+      "colours": {
+        "from": "#191919",
+        "to": "#131413"
+      },
+      "template": {
+        "layout": "stripe",
+        "accent": "#A28639"
+      },
+      "website": "https://www.prioritypass.com",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "priority-pass-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/prioritypass.com"
+      },
+      "popular": null
+    },
+    {
+      "id": "cafe-de-vilis",
+      "name": "Cafe de Vili's",
+      "type": "loyalty",
+      "category": "dining",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#2C3B86",
+        "to": "#161F4C"
+      },
+      "template": {
+        "layout": "gradient"
+      },
+      "website": "https://www.cafedevilis.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "cafe-de-vilis-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/cafedevilis.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "chatime",
+      "name": "Chatime",
+      "type": "loyalty",
+      "category": "dining",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#6B3FB5",
+        "to": "#4B2A85"
+      },
+      "template": {
+        "layout": "gradient"
+      },
+      "website": "https://chatime.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "chatime-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/chatime.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "cinebuzz",
+      "name": "Cinebuzz",
+      "type": "loyalty",
+      "category": "entertainment",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#2E2E36",
+        "to": "#6E5320"
+      },
+      "template": {
+        "layout": "gradient"
+      },
+      "website": "https://www.eventcinemas.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "cinebuzz-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/eventcinemas.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "crunchyroll",
+      "name": "Crunchyroll",
+      "type": "loyalty",
+      "category": "entertainment",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#FF6400",
+        "to": "#D94A00"
+      },
+      "template": {
+        "layout": "gradient"
+      },
+      "website": "https://www.crunchyroll.com",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "crunchyroll-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/crunchyroll.com"
+      },
+      "popular": null
+    },
+    {
+      "id": "dymocks-booklover",
+      "name": "Dymocks Booklover",
+      "type": "loyalty",
+      "category": "entertainment",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#DC062C",
+        "to": "#8E0019"
+      },
+      "template": {
+        "layout": "gradient"
+      },
+      "website": "https://www.dymocks.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "dymocks-booklover-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/dymocks.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "gong-cha",
+      "name": "Gong cha",
+      "type": "loyalty",
+      "category": "dining",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#A6192E",
+        "to": "#6B0F1D"
+      },
+      "template": {
+        "layout": "gradient"
+      },
+      "website": "https://www.gongcha.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "gong-cha-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/gongcha.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "hoyts-rewards",
+      "name": "HOYTS Rewards",
+      "type": "loyalty",
+      "category": "entertainment",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#EC1B24",
+        "to": "#A90D15"
+      },
+      "template": {
+        "layout": "gradient"
+      },
+      "website": "https://www.hoyts.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "hoyts-rewards-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/hoyts.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "levis",
+      "name": "Levi's",
+      "type": "loyalty",
+      "category": "fashion",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#2F4F7F",
+        "to": "#223A5E"
+      },
+      "template": {
+        "layout": "stripe",
+        "accent": "#E8A24B"
+      },
+      "website": "https://www.levi.com",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "levis-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/levi.com"
+      },
+      "popular": null
+    },
+    {
+      "id": "lido-cinemas",
+      "name": "Lido Cinemas",
+      "type": "loyalty",
+      "category": "entertainment",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#EB5848",
+        "to": "#A8362A"
+      },
+      "template": {
+        "layout": "gradient"
+      },
+      "website": "https://www.lidocinemas.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "lido-cinemas-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/lidocinemas.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "palace-cinemas",
+      "name": "Palace Cinemas",
+      "type": "loyalty",
+      "category": "entertainment",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#5C0A16",
+        "to": "#8E1526"
+      },
+      "template": {
+        "layout": "gradient"
+      },
+      "website": "https://www.palacecinemas.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "palace-cinemas-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/palacecinemas.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "walkers-doughnuts",
+      "name": "Walker's Doughnuts",
+      "type": "loyalty",
+      "category": "dining",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#FEDE00",
+        "to": "#431E01"
+      },
+      "template": {
+        "layout": "band"
+      },
+      "website": "https://www.walkersdoughnuts.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "walkers-doughnuts-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/walkersdoughnuts.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "wendys-milk-bar",
+      "name": "Wendy's Milk Bar",
+      "type": "loyalty",
+      "category": "dining",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#F15F74",
+        "to": "#3E588F"
+      },
+      "template": {
+        "layout": "band"
+      },
+      "website": "https://www.wendys.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "wendys-milk-bar-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/wendys.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "david-jones",
+      "name": "David Jones",
+      "type": "loyalty",
+      "category": "department",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#111111",
+        "to": "#4A4A4A"
+      },
+      "template": {
+        "layout": "gradient"
+      },
+      "website": "https://www.davidjones.com",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "david-jones-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/davidjones.com"
+      },
+      "popular": null
+    },
+    {
+      "id": "ikea-family",
+      "name": "IKEA Family",
+      "type": "loyalty",
+      "category": "home",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#0058A3",
+        "to": "#003A6E"
+      },
+      "template": {
+        "layout": "gradient"
+      },
+      "website": "https://www.ikea.com/au/en/",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "ikea-family-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/ikea.com"
+      },
+      "popular": null
+    },
+    {
+      "id": "petbarn",
+      "name": "Petbarn",
+      "type": "loyalty",
+      "category": "general",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#FDC328",
+        "to": "#F5AE14"
+      },
+      "template": {
+        "layout": "gradient"
+      },
+      "website": "https://www.petbarn.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "petbarn-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/petbarn.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "country-road",
+      "name": "Country Road",
+      "type": "loyalty",
+      "category": "fashion",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#252122",
+        "to": "#5A5047"
+      },
+      "template": {
+        "layout": "gradient"
+      },
+      "website": "https://www.countryroad.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "country-road-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/countryroad.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "witchery",
+      "name": "Witchery",
+      "type": "loyalty",
+      "category": "fashion",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#111111",
+        "to": "#5A3A34"
+      },
+      "template": {
+        "layout": "gradient"
+      },
+      "website": "https://www.witchery.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "witchery-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/witchery.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "baby-bunting",
+      "name": "Baby Bunting",
+      "type": "loyalty",
+      "category": "general",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#04848A",
+        "to": "#035C61"
+      },
+      "template": {
+        "layout": "gradient"
+      },
+      "website": "https://www.babybunting.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "baby-bunting-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/babybunting.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "repco",
+      "name": "Repco",
+      "type": "loyalty",
+      "category": "motoring",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#C4241A",
+        "to": "#7E130C"
+      },
+      "template": {
+        "layout": "gradient"
+      },
+      "website": "https://www.repco.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "repco-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/repco.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "total-tools",
+      "name": "Total Tools",
+      "type": "loyalty",
+      "category": "home",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#162261",
+        "to": "#0C1440"
+      },
+      "template": {
+        "layout": "gradient"
+      },
+      "website": "https://www.totaltools.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "total-tools-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/totaltools.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "guzman-y-gomez",
+      "name": "Guzman y Gomez",
+      "type": "loyalty",
+      "category": "dining",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#FFD400",
+        "to": "#F5AE14"
+      },
+      "template": {
+        "layout": "gradient"
+      },
+      "website": "https://www.guzmanygomez.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "guzman-y-gomez-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/guzmanygomez.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "grilld-relish",
+      "name": "Grill'd Relish",
+      "type": "loyalty",
+      "category": "dining",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#C9141C",
+        "to": "#7E0C11"
+      },
+      "template": {
+        "layout": "gradient"
+      },
+      "website": "https://www.grilld.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "grilld-relish-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/grilld.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "hungry-jacks",
+      "name": "Hungry Jack's",
+      "type": "loyalty",
+      "category": "dining",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#C41D24",
+        "to": "#7E1015"
+      },
+      "template": {
+        "layout": "gradient"
+      },
+      "website": "https://www.hungryjacks.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "hungry-jacks-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/hungryjacks.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "starbucks-rewards",
+      "name": "Starbucks Rewards",
+      "type": "loyalty",
+      "category": "dining",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#00643C",
+        "to": "#003D25"
+      },
+      "template": {
+        "layout": "gradient"
+      },
+      "website": "https://www.starbucks.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "starbucks-rewards-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/starbucks.com"
+      },
+      "popular": null
+    },
+    {
+      "id": "liquorland",
+      "name": "Liquorland",
+      "type": "loyalty",
+      "category": "liquor",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#111111",
+        "to": "#5B1022"
+      },
+      "template": {
+        "layout": "gradient"
+      },
+      "website": "https://www.liquorland.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "liquorland-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/liquorland.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "iga",
+      "name": "IGA",
+      "type": "loyalty",
+      "category": "supermarket",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#C9241A",
+        "to": "#7E140D"
+      },
+      "template": {
+        "layout": "gradient"
+      },
+      "website": "https://www.iga.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "iga-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/iga.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "terrywhite-chemmart",
+      "name": "TerryWhite Chemmart",
+      "type": "loyalty",
+      "category": "pharmacy",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#007A3C",
+        "to": "#004D26"
+      },
+      "template": {
+        "layout": "gradient"
+      },
+      "website": "https://terrywhitechemmart.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "terrywhite-chemmart-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/terrywhitechemmart.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "ampol",
+      "name": "Ampol",
+      "type": "loyalty",
+      "category": "motoring",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#18249C",
+        "to": "#0B0F45"
+      },
+      "template": {
+        "layout": "gradient"
+      },
+      "website": "https://www.ampol.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "ampol-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/ampol.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "bp",
+      "name": "bp",
+      "type": "loyalty",
+      "category": "motoring",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#007A00",
+        "to": "#004D00"
+      },
+      "template": {
+        "layout": "gradient"
+      },
+      "website": "https://www.bp.com/en_au/australia/home.html",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "bp-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/bp.com"
+      },
+      "popular": null
+    },
+    {
+      "id": "harris-scarfe",
+      "name": "Harris Scarfe",
+      "type": "loyalty",
+      "category": "department",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#017A12",
+        "to": "#014D0B"
+      },
+      "template": {
+        "layout": "gradient"
+      },
+      "website": "https://www.harrisscarfe.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "harris-scarfe-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/harrisscarfe.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "the-athletes-foot",
+      "name": "The Athlete's Foot",
+      "type": "loyalty",
+      "category": "sport",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#1A1AC8",
+        "to": "#0F0F7A"
+      },
+      "template": {
+        "layout": "gradient"
+      },
+      "website": "https://www.theathletesfoot.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "the-athletes-foot-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/theathletesfoot.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "kathmandu",
+      "name": "Kathmandu",
+      "type": "loyalty",
+      "category": "outdoors",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#15231A",
+        "to": "#4A6B1A"
+      },
+      "template": {
+        "layout": "gradient"
+      },
+      "website": "https://www.kathmandu.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "kathmandu-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/kathmandu.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "anaconda",
+      "name": "Anaconda",
+      "type": "loyalty",
+      "category": "outdoors",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#A84400",
+        "to": "#6B2A00"
+      },
+      "template": {
+        "layout": "gradient"
+      },
+      "website": "https://www.anacondastores.com",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "anaconda-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/anacondastores.com"
+      },
+      "popular": null
+    },
+    {
+      "id": "adairs",
+      "name": "Adairs",
+      "type": "loyalty",
+      "category": "home",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#3E4F4A",
+        "to": "#26332F"
+      },
+      "template": {
+        "layout": "gradient"
+      },
+      "website": "https://www.adairs.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "adairs-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/adairs.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "macpac",
+      "name": "Macpac",
+      "type": "loyalty",
+      "category": "outdoors",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#1F3A34",
+        "to": "#A3300C"
+      },
+      "template": {
+        "layout": "gradient"
+      },
+      "website": "https://www.macpac.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "macpac-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/macpac.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "krispy-kreme",
+      "name": "Krispy Kreme",
+      "type": "loyalty",
+      "category": "dining",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#1F6B3A",
+        "to": "#0F3F20"
+      },
+      "template": {
+        "layout": "gradient"
+      },
+      "website": "https://www.krispykreme.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "krispy-kreme-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://img.logo.dev/krispykreme.com.au"
+      },
+      "popular": null
+    },
+    {
+      "id": "uniqlo",
+      "name": "UNIQLO",
+      "type": "loyalty",
+      "category": "fashion",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#C4121B",
+        "to": "#8C0A12"
+      },
+      "template": {
+        "layout": "gradient"
+      },
+      "website": "https://www.uniqlo.com/au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "uniqlo-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://www.uniqlo.com/au"
+      },
+      "popular": null
+    },
+    {
+      "id": "varsity",
+      "name": "Varsity",
+      "type": "loyalty",
+      "category": "dining",
+      "format": "code128",
+      "numberPattern": null,
+      "colours": {
+        "from": "#281E78",
+        "to": "#18134A"
+      },
+      "template": {
+        "layout": "gradient"
+      },
+      "website": "https://www.varsity.com.au",
+      "checkBalanceUrl": null,
+      "dynamicCode": false,
+      "artwork": {
+        "logo": "varsity-logo.png",
+        "cards": [
+          {
+            "key": "jacquard",
+            "name": "Signature"
+          }
+        ],
+        "source": "https://www.varsity.com.au"
+      },
+      "popular": null
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+# Keeps every file byte for byte: the app refuses one that changed after signing.
+* -text
